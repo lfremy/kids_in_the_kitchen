@@ -2,8 +2,7 @@ import { ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import gingerBread from "../assets/bonhommes-pain-epices-sans-gluten.jpg";
 import crumble from "../assets/crumble.jpg";
-import cookie from "../assets/cookie.jpg";
-import muffin from "../assets/muffin.jpg"
+import blondie from "../assets/blondie.jpg"
 
 
 export const workshopsData = [
@@ -17,40 +16,23 @@ export const workshopsData = [
       'Mardi 23 décembre 2025 - 10h30',
       'Mardi 30 décembre 2025 - 10h30',
     ],
-    available: true,
-    season: 'Décembre 2025',
-  },
-    {
-    id: 'muffin',
-    title: 'Muffins',
-    image: muffin,
-    description: 'Transformez vos enfants en véritables pâtissiers avec notre atelier muffins ! Dans cet atelier 100% en anglais, les petits chefs découvrent le vocabulaire de la cuisine tout en préparant leurs propres muffins moelleux. Un moment ludique où la cuisine et l\'anglais se savourent ensemble ! Chaque enfant repart avec ses créations et un livret d\'activités.',
-    dates: [
-
-      'Lundi 22 décembre 2025 - 10h30',
-      'Lundi 29 décembre 2025 - 10h30',
-    ],
-    available: true,
+    available: false,
     season: 'Décembre 2025',
   },
   {
-    id: 'apple-crumble',
-    title: 'Apple Crumble',
-    image: crumble, 
-    description: '',
-    dates: [],
-    available: false,
-    season: 'Janvier 2026',
-  },
-  {
-    id: 'valentines-cookies',
-    title: 'Valentine\'s Cookies',
-    image: cookie, 
-    description: '',
-    dates: [],
-    available: false,
+    id: 'blondie',
+    title: 'Blondie : la version cookie du brownie',
+    image: blondie, 
+    description: 'Venez découvrir ce gâteau américain, classique des cafés et goûters outre-atlantique. Cousin du brownie, similaire à un cookie géant au coeur moelleux. Sans cacao, avec des noix et des pépites de chocolat blanc ou de caramel.',
+    available: true,
     season: 'Février 2026',
+    dates: [
+      'Lundi 23 février  2026 - 10h30',
+      'Mardi 24 février 2026 - 10h30',
+      'Mercredi 25 février 2026 - 10h30',
+    ],
   },
+ 
 ];
 
 const WorkShop = () => {

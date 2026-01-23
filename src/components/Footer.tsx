@@ -22,10 +22,10 @@ const Footer = () => {
               <div className="flex items-start">
                 <Mail className="h-5 w-5 text-red-600 mr-2 mt-0.5 flex-shrink-0" />
                 <a 
-                  href="mailto:kidsinthekitchen@gmail.com"
+                  href="mailto:kidsinthekitchen91@gmail.com"
                   className="text-gray-300 hover:text-red-600 transition-colors"
                 >
-                  kidsinthekitchen@gmail.com
+                  kidsinthekitchen91@gmail.com
                 </a>
               </div>
               <div className="flex items-start">
