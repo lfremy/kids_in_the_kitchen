@@ -12,27 +12,24 @@ export const workshopsData = [
     image: gingerBread,
     description: 'Plongez vos enfants dans la magie de Noël en préparant de délicieux bonhommes en pain d\'épices ! Dans cet atelier 100% en anglais, les enfants découvrent la culture anglo-saxonne tout en s\'amusant. Ils malaxent la pâte épicée, découpent leurs bonhommes, et les décorent avec des glaçages colorés. Un moment convivial où cuisine et anglais se mélangent naturellement ! Chaque enfant repart avec ses créations et un livret d\'activités.',
     dates: [
-      'Mercredi 17 décembre 2025 - 14h30',
-      'Mardi 23 décembre 2025 - 10h30',
-      'Mardi 30 décembre 2025 - 10h30',
+      'Samedi 12 décembre 2026 - 15h00',
+      'Samedi 19  décembre 2026 - 17h00',
+      'Lundi 21 décembre 2026 - 10h00',
+      'Mardi 22 décembre 2026 - 13h30'
     ],
-    available: false,
+    available: true,
     season: 'Décembre 2025',
   },
   {
     id: 'blondie',
     title: 'Blondie : la version cookie du brownie',
-    image: blondie, 
+    image: blondie,
     description: 'Venez découvrir ce gâteau américain, classique des cafés et goûters outre-atlantique. Cousin du brownie, similaire à un cookie géant au coeur moelleux. Sans cacao, avec des noix et des pépites de chocolat blanc ou de caramel.',
     available: true,
-    season: 'Février 2026',
-    dates: [
-      'Lundi 23 février  2026 - 10h30',
-      'Mardi 24 février 2026 - 10h30',
-      'Mercredi 25 février 2026 - 10h30',
-    ],
+    season: 'Février 2027',
+    dates: [],
   },
- 
+
 ];
 
 const WorkShop = () => {
@@ -64,8 +61,8 @@ const WorkShop = () => {
                   <div className="flex-1 flex items-center justify-between px-6 py-4">
                     <div className="flex items-center gap-3 flex-wrap">
                       <h3 className={`text-xl md:text-2xl font-bold transition-colors ${
-                        workshop.available 
-                          ? 'text-gray-800 group-hover:text-red-600' 
+                        workshop.available
+                          ? 'text-gray-800 group-hover:text-red-600'
                           : 'text-gray-400'
                       }`}>
                         {workshop.title}
@@ -82,8 +79,8 @@ const WorkShop = () => {
                       )}
                     </div>
                     <ChevronRight className={`h-6 w-6 flex-shrink-0 ml-4 transition-all ${
-                      workshop.available 
-                        ? 'text-gray-400 group-hover:text-red-600 group-hover:translate-x-1' 
+                      workshop.available
+                        ? 'text-gray-400 group-hover:text-red-600 group-hover:translate-x-1'
                         : 'text-gray-300'
                     }`} />
                   </div>

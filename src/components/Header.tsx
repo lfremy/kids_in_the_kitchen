@@ -9,6 +9,7 @@ const Header = () => {
   const navItems = [
     { href: '#accueil', label: 'Accueil', isRoute: false },
     { href: '/ateliers', label: 'Les Ateliers', isRoute: true },
+    { href: '/gallery', label: 'Galerie', isRoute: true },
     // { href: '#services', label: 'Tarifs', isRoute: false },
     // { href: '#contact', label: 'Contact', isRoute: false },
   ];

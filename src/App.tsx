@@ -3,6 +3,7 @@ import Footer from './components/Footer';
 import WorkshopDetail from './components/WorkShopDetails';
 import Home from './pages/Home';
 import WorkShop from './pages/Workshop';
+import Gallery from './pages/Gallery';
  
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
@@ -15,7 +16,8 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/ateliers" element={<WorkShop />} />
-             <Route path="/ateliers/:id" element={<WorkshopDetail />} />
+            <Route path="/ateliers/:id" element={<WorkshopDetail />} />
+            <Route path="/gallery" element={<Gallery />} />
           </Routes>
         </main>
         <Footer />
