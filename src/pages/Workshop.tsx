@@ -18,7 +18,7 @@ export const workshopsData = [
       'Mardi 22 décembre 2026 - 13h30'
     ],
     available: true,
-    season: 'Décembre 2025',
+    season: 'Décembre 2026',
   },
   {
     id: 'blondie',

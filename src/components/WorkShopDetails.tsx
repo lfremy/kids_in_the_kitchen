@@ -6,7 +6,7 @@ import { workshopsData } from '../pages/Workshop';
 const WorkshopDetail = () => {
   const { id } = useParams();
   console.log(id)
-  
+
 
   const workshop = workshopsData.find(w => w.id === id);
 
@@ -61,7 +61,7 @@ const WorkshopDetail = () => {
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8 mb-12">
-            
+
 
             <div className="bg-gray-50 rounded-xl p-6 space-y-4">
 
@@ -101,8 +101,8 @@ const WorkshopDetail = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-600">Tarif Individuel</p>
-                  <p className="text-lg font-semibold text-gray-800">20</p>
-                  
+                  <p className="text-lg font-semibold text-gray-800">22</p>
+
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -111,8 +111,8 @@ const WorkshopDetail = () => {
                 </div>
                 <div>
                   <p className="text-sm text-gray-600">Tarif Fratrie</p>
-                  <p className="text-lg font-semibold text-gray-800">15 pour la deuxieme inscription</p>
-                  
+                  <p className="text-lg font-semibold text-gray-800">16 pour la deuxieme inscription</p>
+
                 </div>
               </div>
 
@@ -146,14 +146,14 @@ const WorkshopDetail = () => {
             </p>
 
             <div
-              
+
               className="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-200 shadow-lg hover:shadow-xl"
             >
                 06 73 21 32 30
               <Phone className="h-5 w-5" />
 
             </div>
-            
+
 
           </div>
 

@@ -21,7 +21,7 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-start">
                 <Mail className="h-5 w-5 text-red-600 mr-2 mt-0.5 flex-shrink-0" />
-                <a 
+                <a
                   href="mailto:kidsinthekitchen91@gmail.com"
                   className="text-gray-300 hover:text-red-600 transition-colors"
                 >
@@ -37,21 +37,21 @@ const Footer = () => {
             </div>
           </div>
 
-         
+
 
           {/* <div className="flex justify-center lg:justify-start">
-            <img 
-              src={logo} 
-              alt="Logo de l'entreprise" 
-              className="w-32" 
+            <img
+              src={logo}
+              alt="Logo de l'entreprise"
+              className="w-32"
             />
           </div> */}
         </div>
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
           <p className="text-gray-300">
-            © 2025 Kids in the kitchen. Tous droits réservés. | 
-            <a href="#" className="text-red-600 hover:underline ml-1">Mentions légales</a> | 
+            © 2026 Kids in the kitchen. Tous droits réservés. |
+            <a href="#" className="text-red-600 hover:underline ml-1">Mentions légales</a> |
             <a href="#" className="text-red-600 hover:underline ml-1">Politique de confidentialité</a>
           </p>
         </div>
